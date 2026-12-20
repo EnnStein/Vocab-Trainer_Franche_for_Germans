@@ -1,4 +1,4 @@
-# Vocab-Trainer_Franche_for_Germans
+# Vocab-Trainer_French_for_Germans
 This a program to self control the known vocabulary.
 It supports German to Franche and reversed and all regular terms of verbs.
 The existing files are just examples and no complete lists.
